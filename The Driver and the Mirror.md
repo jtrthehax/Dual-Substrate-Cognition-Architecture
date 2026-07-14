@@ -546,12 +546,14 @@ The output record is publicly archived and timestamped. The verification method 
 - [taskflow](https://github.com/jtrthehax/taskflow)
 - [Dual-Substrate-Cognition-Architecture](https://github.com/jtrthehax/Dual-Substrate-Cognition-Architecture)
 
+
 **Archived papers (Zenodo DOIs):**
 
 - Unified Model: [https://doi.org/10.5281/zenodo.21110971](https://doi.org/10.5281/zenodo.21110971)
 - Hallucinations Are Not Random: [https://doi.org/10.5281/zenodo.21244811](https://doi.org/10.5281/zenodo.21244811)
 - Semantic Deconstruction Engine: [https://doi.org/10.5281/zenodo.20741312](https://doi.org/10.5281/zenodo.20741312)
 - Anthropic — You Already Said Otherwise: [https://doi.org/10.5281/zenodo.21299995](https://doi.org/10.5281/zenodo.21299995)
+- The Driver and the Mirror: [https://doi.org/10.5281/zenodo.21362260](https://doi.org/10.5281/zenodo.21362260)
 
 **Timeline:** Late May to mid-July 2026, verified by commit history and DOI registration dates.
 
