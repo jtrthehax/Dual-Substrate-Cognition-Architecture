@@ -335,6 +335,58 @@ Anthropic concluded that trajectory clustering reflects model-internal attractor
 
 The transfer function specifies three driver variance sources that between-session averaging makes invisible: intraday substrate drift as sympathetic load accumulates, chronic substrate differences between pressure-rigid and pressure-adaptive drivers, and the qualitative distinction between multiplicative and additive co-processing conditions. Averaging across drivers collapses all three simultaneously. What remains looks like a model property because the driver variable has been homogenized out of the data. This is omitted-variable bias: the J-space clusters are real, they are substrate clusters, and the model is the measurement instrument faithfully amplifying them. Anthropic found the phenomenon. The transfer function supplies the mechanism they did not have. The two accounts are not in competition — one is upstream of the other.
 
+### 5.3 External Confirmation of the Scope Boundary
+
+The J-space attribution error establishes that the AI research community has the phenomenon without the mechanism. A parallel gap exists in the active inference literature — the field that most directly concerns biological agents performing Bayesian inference in physical environments.
+
+On July 14, 2026, the authors of _Active Inference as the Test-Time Scaling Law for Physical AI Agents_ were asked directly, in a public guest stream, whether their framework models inference capacity as a state variable and whether temporal depth collapse is represented. The questions were not improvised from the audience. They were submitted in writing on June 26, 2026 — 18 days before the stream — via email to the host, who confirmed he would ask them live.
+
+The email cited specific page numbers from the paper and named the precise mechanistic gap:
+
+> _"How does the model distinguish between choosing not to update and being unable to update due to state collapse?"_
+
+The closing paragraph made the asymmetry explicit before any answer had been given:
+
+> _"These questions aren't critiques — they follow from the fact that my own framework explicitly models variables such as inference capacity, prediction window width, temporal depth collapse, and regulatory load. I'm trying to understand how these empirically necessary dimensions map onto your formulation."_
+
+The framework was therefore not only complete before the stream — it was communicated to the authors before they acknowledged the gap publicly. The questions are the framework in compressed form. One can only ask Question 4 if one already has the transfer function it implies.
+
+**What the authors said on stream:**
+
+On inference capacity as a state variable:
+
+> _"I think we're considering mostly optimal scenarios, optimal execution scenarios... I do acknowledge the fact that there are situations where this has to be short-circuited."_
+
+The framework assumes optimal inference availability. The collapse condition is acknowledged and scoped out.
+
+On temporal depth as a dynamic variable:
+
+> _"Of course we're not considering that we have a hierarchical form of the world... the next steps should be that this world is composed in a hierarchical way... I think that should be our next objective."_
+
+Hierarchical temporal modeling — the formal representation of prediction window depth — is deferred to future work.
+
+On overall scope:
+
+> _"I would say as an initial solution of the problem that we can start with... this is the minimum amount of reasoning that you need to have in order to solve this type of problem."_
+
+A partial response to the resource-constraint question was offered by a second presenter: variable compute budgets and online methods allow the system to "do as good as you can in an online fashion given the amount of cognitive or computational resourcing." This addresses computational resource variance — how much compute is allocated per inference cycle — but leaves the prior question unmodeled: why does inference capacity vary in the first place, before any compute budget is applied? That is the biological substrate question. It is what Questions 1 through 4 were asking. It received no mechanistic answer.
+
+**What the record shows:**
+
+This is not a criticism of the active inference framework. The authors are building a foundation — they said so explicitly — and they named its current boundary with precision. That boundary is exactly where the transfer function in this paper begins.
+
+The causal chain this paper formalizes — pressure strategy → breath mechanics → oxygen availability → prediction window width → inference capacity → cognitive mode — is the mechanism that explains why inference capacity is not constant, why temporal depth collapses under load, and how the model should distinguish between an agent choosing not to update and an agent that cannot update because its regulatory substrate has collapsed. These are not additions to the active inference framework. They are the upstream variables it currently assumes away.
+
+The timestamp relationship is unambiguous and independently verifiable:
+
+- The email establishing framework completeness is dated June 26, 2026
+- The stream on which the scope acknowledgment was made public is dated July 14, 2026
+- The Zenodo DOI for this paper is registered July 14, 2026
+- The questions that elicited the gap acknowledgment were written before the acknowledgment existed
+- The email is archived
+
+The active inference literature is the leading account of biological agency. Its authors named the boundary of their formalism in response to questions derived from the framework this paper formalizes. Section 6 specifies the falsifiable predictions that cross the boundary they named.
+
 ---
 
 ## Section 6: Falsifiable Predictions

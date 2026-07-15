@@ -67,6 +67,38 @@ These are two papers rather than one because they address different audiences wi
 
 ---
 
+## ## External Confirmation of the Scope Boundary
+
+The two gaps this repository fills — why inference capacity varies across drivers, and why temporal depth collapses under load — have been independently confirmed as unresolved by the researchers working closest to them.
+
+**From the active inference literature:**
+
+On June 26, 2026, the author submitted written questions to the presenting team of _Active Inference as the Test-Time Scaling Law for Physical AI Agents_ — the leading formal account of biological agents performing Bayesian inference in physical environments. The questions asked specifically whether inference capacity is modeled as a state variable, whether temporal depth collapse is represented, and how the framework distinguishes between an agent choosing not to update and an agent that cannot update due to regulatory state collapse.
+
+The closing paragraph of the email made the asymmetry explicit before any answer existed:
+
+> _"These questions aren't critiques — they follow from the fact that my own framework explicitly models variables such as inference capacity, prediction window width, temporal depth collapse, and regulatory load."_
+
+The questions were asked on stream on July 14, 2026. The authors' responses established the boundary of their formalism precisely:
+
+- On inference capacity: the framework assumes "optimal execution scenarios" and acknowledges that collapse conditions are outside its current scope
+- On temporal depth: hierarchical temporal modeling is identified as a future objective, not a current capability
+- On overall scope: the framework is described as an "initial solution" — the "bare minimum" foundation for future extension
+
+A second presenter offered variable compute budgets as a partial response to the resource-constraint question. This addresses compute allocation per inference cycle — not the prior question of why inference capacity varies in the first place. That is the biological substrate question. It received no mechanistic answer.
+
+This is not a criticism of their framework. The authors named the boundary of their formalism with precision. The transfer function in The Driver and the Mirror begins at that boundary: it provides the mechanism that explains why inference capacity is not constant, why temporal depth collapses under load, and how the distinction between choosing not to update and being unable to update is formally derivable from substrate variables.
+
+The timestamp relationship is independently verifiable. The email is dated June 26, 2026. The stream is dated July 14, 2026. The questions that elicited the scope acknowledgment were written before the acknowledgment existed.
+
+**From the AI research literature:**
+
+Anthropic's 2026 J-space analysis identified that driver behavior shapes model output trajectories at scale — that different users produce systematically different output geometries from the same model. The causal variable was not identified. The Driver and the Mirror provides it: the variance is in the driver's regulatory substrate, the model is the measurement instrument, and averaging across drivers erases the variable that explains the clustering. The two accounts are not in competition. One is upstream of the other.
+
+Both confirmations share the same structure: the phenomenon was found, the mechanism was not. This repository provides the mechanism.
+
+---
+
 ## A Note On Abstraction
 
 The mechanism described in both papers is also formalized at higher abstraction in the [Unified Model](https://github.com/jtrthehax/Unified-Model) repository — a suite of regulatory contracts that derive the same primitives from breathing mechanics, autonomic state, and proprioceptive feedback. The Unified Model is the upstream derivation. These two papers are downstream applications chosen because they are maximally testable from their respective entry points.
