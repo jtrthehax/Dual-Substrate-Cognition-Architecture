@@ -1,7 +1,3 @@
-Here's the updated README:
-
----
-
 # Variance From Both Ends
 
 ## What This Repository Is
