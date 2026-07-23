@@ -25,6 +25,7 @@ Language as a typed system is not a metaphor. It is the mechanism. The forward d
 
 ---
 
+## Section 1 — The Assumption Everyone Makes
 ## 1.1 The Assumption Everyone Makes
 
 Communication feels like meaning transfer. A speaker has a thought, converts it into words, and delivers those words to a listener, who receives the meaning. The thought travels from one mind to another. This is the intuitive account, and it is wrong in a precise and consequential way.
@@ -67,6 +68,7 @@ The result was not a new failure mode. On the structural account, every compress
 
 ---
 
+## Section 2 — Every Word Has an Implicit Type
 ### 2.1 Every Word Has an Implicit Type
 
 Words are not atomic units of meaning. They are typed variables — containers whose surface form is stable but whose content is determined by the type properties the receiver assigns to them during decompression. Those properties are not visible in the token. They are inferred, automatically and almost instantaneously, from the receiver's dictionary. The inference feels like reading. It is closer to compilation.
@@ -172,6 +174,7 @@ This paper will not concede that the visibility difference is sufficient to sust
 
 ---
 
+## Section 3 — The Clarification Mechanism
 ## 3.1 The Clarification Mechanism
 
 When a human receiver encounters a type they cannot resolve from the constraints provided, they have an option that no other receiver type has: they can stop and ask. The question takes different surface forms — "what do you mean by that?", "can you give me an example?", "are you talking about X or Y?" — but the structural operation is always the same. The receiver has detected a gap in the decompression dictionary. They are requesting the missing constraint before proceeding.
@@ -236,6 +239,7 @@ This is the bridge to Section 4, which traces the physiological mechanism that p
 
 ---
 
+## Section 4 — Emotional Valence Drift
 ### 4.1 The Mechanism
 
 Valence drift is not a psychological phenomenon. It is a structural outcome of a finite-resource system operating under load. The mechanism has three steps, each following from the last.
@@ -400,7 +404,7 @@ Three dictionaries. Three regulatory states. Three prior distribution weightings
 
 ---
 
-## 6.3 Institutions Under Chronic Load Default to Negative Valence
+### 6.3 Institutions Under Chronic Load Default to Negative Valence
 
 The institutional valence pattern is not random. Institutions operating under chronic load — regulatory pressure, liability exposure, reputational risk, resource constraint — pre-assign negative valence to entire categories of tokens before any individual conversation begins. This pattern holds for institutions where the dominant regulatory goal is risk-minimisation; institutions oriented around other goals — civil rights organisations, patient advocacy groups, development agencies — assemble different institutional dictionaries under different load conditions. The institutional dictionary arrives pre-loaded by the conditions that shaped it. The type binding is already set when the sender's tokens enter the system. The individual receiver within the institution is not applying a personal dictionary — they are applying the institutional dictionary assembled by the organisation's chronic pressure-mode regulatory state, as established in Section 4.4.
 
@@ -485,10 +489,6 @@ Explicit constraints are the components of constraint density — the individual
 This reframing has a concrete consequence: the standard remedies for ambiguity — write more clearly, be more precise, choose better words — are addressing the wrong variable. Clarity is a surface property. Constraint density is a structural property. A sender who has been told to be clearer will revise the surface. A sender who understands that missing and implicit types force synthesis will revise the structure — binding the variables, declaring the operations, eliminating the embedded assertions. These are different interventions producing different outcomes. The surface revision may produce a compression that reads as clearer while remaining equally underconstrained at the type level. The structural revision reduces hallucination probability whether or not the surface form changes.
 
 Underspecified types produce deterministic failures. The failures are predictable from the input geometry before generation occurs. This is not a property of any particular receiver — it is a property of what the sender shipped.
-
----
-
-Here's the patched 8.2:
 
 ---
 
@@ -878,4 +878,6 @@ What remains is the application. Explicit type binding reduces divergence — no
 AI did not create the problem. It made the problem's cost undeniable by producing it at scale, attributing it to a legible system rather than a diffuse social process, and making the divergence available for inspection rather than absorbing it into the social record as ordinary misunderstanding. Structure hallucination in AI output and meaning hallucination in human interpretation are the same failure mode — geometry-preserving distortions produced by a receiver's prior distribution filling type bindings the sender did not declare, in proportion to the residual schema distance between dictionaries the sender could not see. The mechanism is older than the name hallucination by the entire history of language. The insight that meaning is inferred rather than transmitted is older still — it runs through Grice's cooperative principle, relevance theory, and the hermeneutic tradition. What this paper adds is not the philosophical position but its operationalization: a formal equation, a measurable variable, a diagnostic tool, and an existence proof that explicit type binding produces recoverable compression. The position was known. The instrument was not.
 
 No one can read minds. The forward direction is building systems that do not require them to.
+
+---
 
