@@ -1,7 +1,4 @@
 # Language as a Typed System
-_Why Humans and AI Hallucinate_
-
----
 
 ## Abstract
 
@@ -13,6 +10,18 @@ $$H \propto \frac{\delta}{D}$$
 
 where δ is the residual schema distance between sender and receiver dictionaries — the gap that remains after the input's explicit constraints have done their binding work — and D is the constraint density of the input. This is a property of the transaction between the input and the receiver's current dictionary, not of the receiver's capacity alone. D is the lever the sender controls. δ is a relational property that changes with the receiver's regulatory state independently of the input.
 
+_This initial formulation captures the sender-side contribution to divergence — what was left implicit relative to what was made explicit. It is necessary but not sufficient. Two additional terms complete the account._
+
+_T is the receiver's decompression topology — the geometry of how they traverse argument space for a given input. In human receivers, T is shaped by prior distribution, institutional training, regulatory state, and compliance conditioning. In AI receivers, T is shaped by training data, objective function, and alignment procedures. T is not fixed. It is modified by everything that shaped the receiver before the input arrived. The same input produces different outputs across different T values regardless of δ/D._
+
+_S is the receiver's sampling policy — whether decompression preserves uncertainty or collapses it. A receiver who synthesises a single binding and proceeds as though it were resolved has applied S = argmax. A receiver who flags the gap, expresses uncertainty, or requests clarification has preserved branching. S = argmax applied to high δ/D input produces fabricated certainty. The output is coherent. The divergence is invisible. The receiver does not know they are wrong._
+
+_The complete relationship is:_
+
+$$H = f\left(\frac{\delta}{D}, T, S\right)$$
+
+_δ/D is the input property the sender controls. T is the receiver architecture the receiver brings. S is the output policy the receiver applies. All three contribute independently to divergence. Fixing only δ/D — shipping more explicit constraints — does not address a receiver whose T is ossified or whose S has collapsed._
+
 When human receivers encounter missing types, they detect the gap and negotiate — clarification is type negotiation, an iterative alignment of dictionaries before synthesis proceeds. When that detection fails, the receiver synthesises a binding from prior distribution and proceeds as though the type were resolved. The output is coherent. It diverges from the sender's intent in proportion to the unresolved residual schema distance. This is structurally identical to AI hallucination. The difference is the dictionary: human gap-filling draws from biographical prior, AI gap-filling draws from population-average training distribution. The failure type is the same. The substrate is different.
 
 Both failure modes are linguistic inevitabilities, not receiver defects. No one can read minds. The sender's intent is not in the tokens. It can only be recovered by a receiver whose dictionary is close enough to the sender's, given the constraints that were shipped. When those conditions are not met, synthesis occurs. The synthesis is always faithful to the receiver's dictionary. It is wrong in proportion to what the input did not contain.
@@ -21,7 +30,7 @@ This paper does not claim to discover that meaning is inferred rather than trans
 
 The Semantic Deconstruction Engine is the applied demonstration of this mechanism — a structural audit pipeline that detects missing types, undeclared constraints, and misbound variables before synthesis occurs, operationalising the theoretical account as a predictive instrument. Its flag registry is a taxonomy of type failures. Its compression score is a measurement of constraint density. Its flag density serves as the operational proxy for residual schema distance, with validation ongoing.
 
-Language as a typed system is not a metaphor. It is the mechanism. The forward direction is building communication systems — human and AI — that ship explicit decompression dictionaries rather than assuming the receiver will supply what the input did not.
+Language as a typed system is not a metaphor. It is the mechanism. The forward direction is building communication systems — human and AI — that ship explicit decompression dictionaries rather than assuming the receiver will supply what the input did not — and that preserve branching rather than collapsing uncertainty into fabricated certainty at the output layer, regardless of how well-formed the input was.
 
 ---
 
@@ -878,6 +887,3 @@ What remains is the application. Explicit type binding reduces divergence — no
 AI did not create the problem. It made the problem's cost undeniable by producing it at scale, attributing it to a legible system rather than a diffuse social process, and making the divergence available for inspection rather than absorbing it into the social record as ordinary misunderstanding. Structure hallucination in AI output and meaning hallucination in human interpretation are the same failure mode — geometry-preserving distortions produced by a receiver's prior distribution filling type bindings the sender did not declare, in proportion to the residual schema distance between dictionaries the sender could not see. The mechanism is older than the name hallucination by the entire history of language. The insight that meaning is inferred rather than transmitted is older still — it runs through Grice's cooperative principle, relevance theory, and the hermeneutic tradition. What this paper adds is not the philosophical position but its operationalization: a formal equation, a measurable variable, a diagnostic tool, and an existence proof that explicit type binding produces recoverable compression. The position was known. The instrument was not.
 
 No one can read minds. The forward direction is building systems that do not require them to.
-
----
-
